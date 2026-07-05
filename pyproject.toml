@@ -1,0 +1,11 @@
+[project]
+name = "ssg-markdown"
+version = "1.0.0"
+description = "Static site generator from markdown"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = false
